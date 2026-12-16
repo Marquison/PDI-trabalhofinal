@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics>=8.4
+opencv-python
+numpy
+scipy
+pillow
+imageio-ffmpeg
+pytest
+matplotlib
