@@ -25,7 +25,7 @@ O arquivo `assistente/pipeline.py` (função `processar`) segue essa ordem.
 | Equalização de histograma  | `realce.py`               | 248-258 | Espalha os tons; o limite evita estourar o ruído     |
 | YIQ                        | `realce.py`               | 111-112 | Realça só o brilho (Y), sem mexer na cor             |
 | Diferença entre quadros    | `movimento.py`            | 311     | Detecta movimento sem usar rede neural               |
-| Frequências em sinais      | `som.py`, `3_avaliar`     | 397-404 | Frequência de cada sinal, conferida pela DFT         |
+| Frequências em sinais      | `som.py`                  | 397-404 | Cada tipo de alerta é uma senoide numa frequência    |
 
 ## Geometria
 

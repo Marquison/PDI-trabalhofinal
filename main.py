@@ -58,14 +58,9 @@ def comparar_realce():
     rodar_script("2_comparar_realce")
 
 
-def avaliar_otimizacoes():
-    rodar_script("3_avaliar_otimizacoes")
-
-
 OPCOES = {"1": ("Rodar", rodar),
           "2": ("Comparar realce no escuro", comparar_realce),
-          "3": ("Avaliar otimizações", avaliar_otimizacoes),
-          "4": ("Limpar resultados", limpar)}
+          "3": ("Limpar resultados", limpar)}
 
 
 def mostrar_menu():
