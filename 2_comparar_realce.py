@@ -2,7 +2,7 @@
 
 Pega quadros claros dos vídeos, escurece de propósito (com ruído e JPEG),
 aplica cada técnica e compara a profundidade estimada com a da imagem clara.
-Uso: python 3_comparar_realce.py
+Uso: python 2_comparar_realce.py
 Saída em saida/comparacao_realce/: tabela.csv e exemplos.jpg
 """
 import csv

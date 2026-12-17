@@ -2,7 +2,7 @@
 
 A referência roda a rede em todos os quadros. As outras configurações são
 comparadas quadro a quadro com ela.
-Uso: python 4_avaliar_otimizacoes.py
+Uso: python 3_avaliar_otimizacoes.py
 Saída em saida/avaliacao/: tabela.csv, decodificacao.csv e sinais.png
 """
 import csv
@@ -89,13 +89,14 @@ def medir_decodificacao(video, repeticoes=200):
 
 
 def desenhar_sinais():
-    """Espectro (DFT) de cada sinal: as frequências não se sobrepõem."""
+    """Espectro (DFT) de cada sinal. Esquerda e direita coincidem de propósito."""
     plt.figure(figsize=(9, 4))
     for direcao, assinatura in ASSINATURAS.items():
         audio = sintetizar([{direcao: 10}] * 30, 30).sum(axis=1)
         frequencias = np.fft.rfftfreq(len(audio), 1 / TAXA_AMOSTRAGEM)
         espectro = np.abs(np.fft.rfft(audio))
-        plt.plot(frequencias, espectro / espectro.max(), label=f"{direcao} ({assinatura['frequencia']} Hz)")
+        plt.plot(frequencias, espectro / espectro.max(), linestyle="--" if direcao == "direita" else "-",
+                 label=f"{direcao} ({assinatura['frequencia']} Hz)")
     plt.xlim(0, 1200)
     plt.xlabel("frequência (Hz)")
     plt.ylabel("magnitude normalizada")

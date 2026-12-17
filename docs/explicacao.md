@@ -25,7 +25,7 @@ O arquivo `assistente/pipeline.py` (função `processar`) segue essa ordem.
 | Equalização de histograma  | `realce.py`               | 248-258 | Espalha os tons; o limite evita estourar o ruído     |
 | YIQ                        | `realce.py`               | 111-112 | Realça só o brilho (Y), sem mexer na cor             |
 | Diferença entre quadros    | `movimento.py`            | 311     | Detecta movimento sem usar rede neural               |
-| Frequências em sinais      | `som.py`, `4_avaliar`     | 397-404 | Um tom por direção, conferido pela DFT               |
+| Frequências em sinais      | `som.py`, `3_avaliar`     | 397-404 | Frequência de cada sinal, conferida pela DFT         |
 
 ## Geometria
 
@@ -41,7 +41,7 @@ O arquivo `assistente/pipeline.py` (função `processar`) segue essa ordem.
 |-----------|---------|----------|
 | Frente    | 150 Hz  | os dois  |
 | Esquerda  | 400 Hz  | esquerdo |
-| Direita   | 700 Hz  | direito  |
+| Direita   | 400 Hz  | direito  |
 | Sem visão | 1000 Hz | os dois  |
 
 Quanto mais perto, mais rápidos os pulsos. O nível sobe a cada 30 cm a partir de 3 m.

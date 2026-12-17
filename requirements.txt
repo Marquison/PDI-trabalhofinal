@@ -6,5 +6,4 @@ numpy
 scipy
 pillow
 imageio-ffmpeg
-pytest
 matplotlib

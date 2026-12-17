@@ -1,6 +1,6 @@
 """Sinais sem fala para condução óssea.
 
-Cada direção tem frequência e lado próprios. O ritmo dos pulsos acelera com
+Esquerda e direita usam o mesmo tom: quem indica o lado é o fone que toca. O ritmo dos pulsos acelera com
 o nível; no nível máximo o som fica contínuo. Frequências baixas (150 Hz)
 são sentidas mais como vibração, por isso ficam com o alerta de frente.
 """
@@ -12,8 +12,8 @@ from .decisao import NIVEL_MAXIMO
 TAXA_AMOSTRAGEM = 44100
 ASSINATURAS = {
     "frente": {"frequencia": 150, "volume": (1.0, 1.0)},
-    "esquerda": {"frequencia": 400, "volume": (1.0, 0.15)},
-    "direita": {"frequencia": 700, "volume": (0.15, 1.0)},
+    "esquerda": {"frequencia": 400, "volume": (1.0, 0.0)},
+    "direita": {"frequencia": 400, "volume": (0.0, 1.0)},
     "sem_visao": {"frequencia": 1000, "volume": (0.5, 0.5)},
 }
 

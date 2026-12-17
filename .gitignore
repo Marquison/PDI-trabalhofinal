@@ -1,9 +1,11 @@
 .venv/
 __pycache__/
-.pytest_cache/
 *.pt
 *.onnx
 modelos/
 saida/
 videos/*
 !videos/.gitkeep
+docs/guia_de_estudo.pdf
+docs/roteiro_video.pdf
+docs/passo_a_passo.jpg

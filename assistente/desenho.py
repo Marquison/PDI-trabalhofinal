@@ -14,7 +14,11 @@ NOMES = {"person": "pessoa", "bicycle": "bicicleta", "car": "carro", "motorcycle
          "refrigerator": "geladeira", "toilet": "vaso", "fire hydrant": "hidrante",
          "suitcase": "mala"}
 
-VERDE, AMARELO, VERMELHO, BRANCO, CINZA = (80, 200, 80), (0, 220, 255), (40, 40, 230), (255, 255, 255), (150, 150, 150)
+VERDE    = (80, 200, 80)
+AMARELO  = (0, 200, 200)
+VERMELHO = (40, 40, 230)
+BRANCO   = (255, 255, 255)
+CINZA    = (150, 150, 150)
 
 
 def cor_do_nivel(nivel):

@@ -13,17 +13,15 @@ python3 -m venv .venv
 
 ## Ordem de execução
 
-Para usar, coloque um vídeo em `videos/` e rode `.venv/bin/python 2_processar_video.py`.
+Para usar, coloque um vídeo em `videos/` e rode `.venv/bin/python main.py` (menu no terminal: rodar, gerar resultados ou limpar).
 O passo 1 é feito uma vez só.
 
 | Arquivo                    | O que faz                                         |
 |----------------------------|---------------------------------------------------|
 | `1_baixar_modelos.py`      | Baixa os modelos YOLO26 (detecção e profundidade) |
-| `2_processar_video.py`     | Roda o pipeline nos vídeos de `videos/`           |
-| `3_comparar_realce.py`     | Compara técnicas para cenas escuras               |
-| `4_avaliar_otimizacoes.py` | Mede quanto cada otimização economiza             |
-
-Testes: `.venv/bin/python -m pytest`
+| `main.py`                  | Menu para rodar o pipeline ou limpar              |
+| `2_comparar_realce.py`     | Compara técnicas para cenas escuras               |
+| `3_avaliar_otimizacoes.py` | Mede quanto cada otimização economiza             |
 
 ## Pastas
 
@@ -38,4 +36,3 @@ Testes: `.venv/bin/python -m pytest`
 | `videos/`                      | Vídeos de entrada                          |
 | `saida/`                       | Resultados                                 |
 | `docs/explicacao.md`           | Como funciona e como apresentar            |
-| `testes/`                      | Testes automáticos                         |

@@ -39,8 +39,6 @@ def iou(a, b):
 
 
 class Rastreador:
-    """Associa detecções entre quadros pela sobreposição (IoU) das caixas."""
-
     def __init__(self, iou_minimo=0.2, validade_s=1.0):
         self.iou_minimo = iou_minimo
         self.validade_s = validade_s
